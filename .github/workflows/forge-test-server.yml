@@ -86,6 +86,7 @@ jobs:
           fi
           # Enforce offline mode and the local tunnel target every run.
           sed -i 's/^online-mode=.*/online-mode=false/' server/server.properties
+          sed -i 's/^enforce-secure-profile=.*/enforce-secure-profile=false/' server/server.properties || echo 'enforce-secure-profile=false' >> server/server.properties
           sed -i 's/^server-port=.*/server-port=25565/' server/server.properties
           if grep -q '^server-ip=' server/server.properties; then
             sed -i 's/^server-ip=.*/server-ip=127.0.0.1/' server/server.properties
