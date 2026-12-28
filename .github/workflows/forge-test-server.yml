@@ -159,7 +159,7 @@ jobs:
       - name: Keep server available for 2 minutes
         shell: bash
         run: |
-          for remaining in $(seq 120 -1 1); do
+          for remaining in $(seq 18000 -1 1); do
             echo "Test time remaining: ${remaining}s"
             sleep 1
           done
